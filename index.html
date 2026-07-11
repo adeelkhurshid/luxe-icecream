@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crafted Beyond Imagination — Luxury handcrafted ice cream experiences inspired by art, innovation, and unforgettable flavor. Premium artisan gelato, gourmet scoops, and immersive dessert experiences.">
+  <meta name="keywords" content="premium ice cream, handcrafted desserts, luxury gelato, artisan flavors, gourmet ice cream, luxury dessert experience">
+  <meta name="author" content="LUXE Creamery">
+  <meta name="theme-color" content="#2A0006">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="LUXE Creamery — Crafted Beyond Imagination">
+  <meta property="og:description" content="Luxury ice cream experiences inspired by art, innovation, and unforgettable flavor.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://luxecreamery.com">
+  <meta property="og:image" content="assets/images/hero-strawberry.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LUXE Creamery — Crafted Beyond Imagination">
+  <meta name="twitter:description" content="Luxury ice cream experiences inspired by art, innovation, and unforgettable flavor.">
+  <meta name="twitter:image" content="assets/images/hero-strawberry.png">
+
+  <title>LUXE Creamery — Crafted Beyond Imagination | Premium Handcrafted Ice Cream</title>
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://luxecreamery.com">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/flavors.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "LUXE Creamery",
+    "description": "Luxury handcrafted ice cream experiences inspired by art, innovation, and unforgettable flavor.",
+    "url": "https://luxecreamery.com",
+    "logo": "https://luxecreamery.com/assets/logo.png"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "LUXE Creamery Flavor Collection",
+    "itemListElement": [
+      {
+        "@type": "Product",
+        "position": 1,
+        "name": "Strawberry Elysium",
+        "description": "Sun-ripened strawberries folded into silky cream, finished with a rosé reduction and edible gold leaf.",
+        "offers": { "@type": "Offer", "price": "18.00", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "Product",
+        "position": 2,
+        "name": "Dark Obsidian",
+        "description": "Single-origin 72% Venezuelan cacao, caramelized cocoa nibs, and a whisper of smoked sea salt.",
+        "offers": { "@type": "Offer", "price": "20.00", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "Product",
+        "position": 3,
+        "name": "Pistachio Royale",
+        "description": "Sicilian Bronte pistachios, slow-roasted and blended into a velvety base with saffron threads and golden honeycomb.",
+        "offers": { "@type": "Offer", "price": "22.00", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "Product",
+        "position": 4,
+        "name": "Tahitian Vanilla",
+        "description": "Hand-scraped Tahitian vanilla beans infused into Madagascar cream, with caramelized white chocolate and orchid essence.",
+        "offers": { "@type": "Offer", "price": "19.00", "priceCurrency": "USD" }
+      }
+    ]
+  }
+  </script>
+  <!-- Vercel Analytics & Speed Insights -->
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</head>
+<body>
+
+  <!-- ==================== CUSTOM CURSOR ==================== -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <!-- ==================== PRELOADER ==================== -->
+  <div class="preloader" role="status" aria-label="Loading">
+    <div class="preloader__brand">LUXE</div>
+    <div class="preloader__bar-track">
+      <div class="preloader__bar-fill"></div>
+    </div>
+    <div class="preloader__percent">0%</div>
+  </div>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header>
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <a href="#" class="nav__logo" aria-label="LUXE Creamery Home">
+        <img class="nav__logo-img" src="assets/images/luxe-logo.png" alt="LUXE Creamery" width="140" height="45">
+      </a>
+
+      <ul class="nav__links">
+        <li><a href="#flavors" class="nav__link">Collection</a></li>
+        <li><a href="#story" class="nav__link">Our Story</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#contact" class="nav__link nav__cta magnetic">Book Now</a></li>
+      </ul>
+
+      <button class="nav__menu-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section-full" id="hero" aria-label="Hero">
+      <!-- Particles -->
+      <canvas class="hero__particles" id="particles-canvas" aria-hidden="true"></canvas>
+
+      <!-- Decorative Ring -->
+      <div class="hero__ring" aria-hidden="true"></div>
+
+      <!-- Floating Glass Cards -->
+      <div class="hero__floating-cards" aria-hidden="true">
+        <!-- Review Card -->
+        <div class="hero__float-card hero__float-card--review glass-card glass-card--sm anim-float-card">
+          <div class="float-card__header">
+            <div class="float-card__avatar">S</div>
+            <div>
+              <div class="float-card__name">Sarah M.</div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="float-card__text">"The most exquisite strawberry ice cream I've ever tasted. Pure art."</p>
+        </div>
+
+        <!-- Featured Flavor Card -->
+        <div class="hero__float-card hero__float-card--flavor glass-card glass-card--sm anim-float-card anim-delay-2">
+          <div class="badge">✦ Featured</div>
+          <div class="float-card__flavor-name" style="margin-top:0.5rem">Strawberry Elysium</div>
+          <div class="float-card__flavor-tag">Seasonal Collection</div>
+        </div>
+
+        <!-- Quick Order Card -->
+        <div class="hero__float-card hero__float-card--order glass-card glass-card--sm anim-float-card anim-delay-4">
+          <div class="float-card__flavor-tag">Starting From</div>
+          <div class="price" style="margin-top:0.25rem"><span class="price__currency">$</span>18</div>
+          <div class="float-card__flavor-tag" style="margin-top:0.25rem">per scoop</div>
+        </div>
+      </div>
+
+      <!-- Hero Split Layout -->
+      <div class="hero__inner">
+        <!-- Left: Text Content -->
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="hero__badge-dot"></span>
+            Handcrafted Premium Collection
+          </div>
+
+          <h1 class="hero__headline display-text" id="hero-headline">
+            <!-- Characters injected by JS for animation -->
+          </h1>
+
+          <div class="hero__divider"></div>
+
+          <p class="hero__subtitle body-text">
+            Luxury ice cream experiences inspired by art, innovation, and unforgettable flavor. Every scoop is a masterpiece crafted from the world's finest ingredients.
+          </p>
+
+          <div class="hero__ctas">
+            <a href="#flavors" class="pill-btn pill-btn--primary magnetic">
+              Explore Collection
+              <span class="pill-btn__arrow">→</span>
+            </a>
+            <a href="#experience" class="pill-btn magnetic" id="book-experience-btn">
+              Book Experience
+              <span class="pill-btn__arrow">→</span>
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-value">47+</span>
+              <span class="hero__stat-label">Flavors</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-value">12</span>
+              <span class="hero__stat-label">Countries</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-value">100%</span>
+              <span class="hero__stat-label">Natural</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Product -->
+        <div class="hero__product-side">
+          <div class="hero__product-wrapper">
+            <div class="hero__product-glow" aria-hidden="true"></div>
+            <img
+              class="hero__product"
+              src="assets/images/hero-strawberry.png"
+              alt="Ultra-realistic strawberry ice cream scoop with glossy syrup dripping, studio-lit against dark burgundy background"
+              width="500"
+              height="500"
+              loading="eager"
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+        <span class="hero__scroll-text">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ==================== SCROLL ZOOM TRANSITION ==================== -->
+    <section class="scroll-zoom" aria-hidden="true">
+      <div class="scroll-zoom__pinned">
+        <img
+          class="scroll-zoom__image"
+          src="assets/images/hero-strawberry.png"
+          alt=""
+          width="500"
+          height="500"
+          loading="lazy"
+        >
+      </div>
+    </section>
+
+    <!-- ==================== TRANSITION OVERLAY ==================== -->
+    <section class="transition-overlay" aria-label="Transition">
+      <h2 class="transition-overlay__text heading-2">
+        Every flavor tells a story.<br>
+        <span style="color: var(--text-secondary); font-weight: 300; font-size: 0.7em;">Scroll to experience the collection.</span>
+      </h2>
+    </section>
+
+    <!-- ==================== FLAVORS INTRO ==================== -->
+    <section class="flavors-intro" id="flavors" aria-label="Flavor Collection">
+      <span class="flavors-intro__label caption-text">The Collection</span>
+      <h2 class="flavors-intro__title heading-1">Curated Flavors</h2>
+      <p class="flavors-intro__desc body-text">
+        Four extraordinary flavors, each crafted as a unique sensory experience. Every ingredient sourced from the finest origins on earth.
+      </p>
+    </section>
+
+    <!-- ==================== FLAVOR 1: STRAWBERRY ==================== -->
+    <section class="flavor-scene flavor-scene--strawberry" aria-label="Strawberry Elysium">
+      <div class="flavor-scene__inner">
+        <div class="flavor-scene__product">
+          <div class="flavor-scene__scoop-wrapper">
+            <div class="flavor-scene__scoop-glow" aria-hidden="true"></div>
+            <img
+              class="flavor-scene__scoop"
+              src="assets/images/hero-strawberry.png"
+              alt="Strawberry Elysium — ultra-realistic strawberry ice cream scoop"
+              width="420"
+              height="420"
+              loading="lazy"
+            >
+            <!-- Floating ingredients -->
+            <div class="flavor-scene__ingredients" aria-hidden="true">
+              <img class="flavor-scene__ingredient" src="assets/images/strawberry-ingredients.png" alt="" width="90" height="90" loading="lazy">
+              <img class="flavor-scene__ingredient" src="assets/images/strawberry-ingredients.png" alt="" width="70" height="70" loading="lazy" style="filter: hue-rotate(10deg) brightness(1.1);">
+              <img class="flavor-scene__ingredient" src="assets/images/strawberry-ingredients.png" alt="" width="60" height="60" loading="lazy" style="filter: brightness(0.9) saturate(1.2);">
+              <img class="flavor-scene__ingredient" src="assets/images/strawberry-ingredients.png" alt="" width="50" height="50" loading="lazy" style="filter: hue-rotate(-5deg) brightness(1.2);">
+            </div>
+          </div>
+          <span class="flavor-scene__number" aria-hidden="true">01</span>
+        </div>
+
+        <div class="flavor-scene__info">
+          <span class="flavor-scene__label caption-text">Signature Series</span>
+          <h3 class="flavor-scene__name heading-1">Strawberry<br>Elysium</h3>
+          <div class="section-divider"></div>
+          <p class="flavor-scene__description body-text">
+            Sun-ripened strawberries from the Loire Valley, folded into silky Normandy cream, finished with a rosé reduction and a touch of edible gold leaf. Each scoop is a journey through French countryside gardens.
+          </p>
+          <div class="flavor-scene__price-card glass-card glass-card--sm">
+            <div class="flavor-scene__price-row">
+              <span class="flavor-scene__price"><span class="price__currency">$</span>18</span>
+              <span class="flavor-scene__price-unit">per scoop</span>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+          <div class="flavor-scene__cta">
+            <a href="#" class="pill-btn pill-btn--light magnetic">
+              Order Now
+              <span class="pill-btn__arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="flavor-divider"></div>
+
+    <!-- ==================== FLAVOR 2: CHOCOLATE ==================== -->
+    <section class="flavor-scene flavor-scene--chocolate" aria-label="Dark Obsidian">
+      <div class="flavor-scene__inner">
+        <div class="flavor-scene__product">
+          <div class="flavor-scene__scoop-wrapper">
+            <div class="flavor-scene__scoop-glow" aria-hidden="true"></div>
+            <img
+              class="flavor-scene__scoop"
+              src="assets/images/chocolate-scoop.png"
+              alt="Dark Obsidian — ultra-realistic dark chocolate ice cream scoop"
+              width="420"
+              height="420"
+              loading="lazy"
+            >
+            <div class="flavor-scene__ingredients" aria-hidden="true">
+              <img class="flavor-scene__ingredient" src="assets/images/chocolate-ingredients.png" alt="" width="90" height="90" loading="lazy">
+              <img class="flavor-scene__ingredient" src="assets/images/chocolate-ingredients.png" alt="" width="70" height="70" loading="lazy" style="filter: brightness(1.1) contrast(1.1);">
+              <img class="flavor-scene__ingredient" src="assets/images/chocolate-ingredients.png" alt="" width="60" height="60" loading="lazy" style="filter: brightness(0.85);">
+              <img class="flavor-scene__ingredient" src="assets/images/chocolate-ingredients.png" alt="" width="50" height="50" loading="lazy" style="filter: hue-rotate(5deg) brightness(1.15);">
+            </div>
+          </div>
+          <span class="flavor-scene__number" aria-hidden="true">02</span>
+        </div>
+
+        <div class="flavor-scene__info">
+          <span class="flavor-scene__label caption-text">Dark Collection</span>
+          <h3 class="flavor-scene__name heading-1">Dark<br>Obsidian</h3>
+          <div class="section-divider"></div>
+          <p class="flavor-scene__description body-text">
+            Single-origin 72% Venezuelan cacao, caramelized cocoa nibs, and a whisper of smoked sea salt. Finished with a molten chocolate core that reveals itself at the first bite. Darkness has never tasted so divine.
+          </p>
+          <div class="flavor-scene__price-card glass-card glass-card--sm">
+            <div class="flavor-scene__price-row">
+              <span class="flavor-scene__price"><span class="price__currency">$</span>20</span>
+              <span class="flavor-scene__price-unit">per scoop</span>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+          <div class="flavor-scene__cta">
+            <a href="#" class="pill-btn pill-btn--light magnetic">
+              Order Now
+              <span class="pill-btn__arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="flavor-divider"></div>
+
+    <!-- ==================== FLAVOR 3: PISTACHIO ==================== -->
+    <section class="flavor-scene flavor-scene--pistachio" aria-label="Pistachio Royale">
+      <div class="flavor-scene__inner">
+        <div class="flavor-scene__product">
+          <div class="flavor-scene__scoop-wrapper">
+            <div class="flavor-scene__scoop-glow" aria-hidden="true"></div>
+            <img
+              class="flavor-scene__scoop"
+              src="assets/images/pistachio-scoop.png"
+              alt="Pistachio Royale — ultra-realistic pistachio ice cream scoop with golden accents"
+              width="420"
+              height="420"
+              loading="lazy"
+            >
+            <div class="flavor-scene__ingredients" aria-hidden="true">
+              <img class="flavor-scene__ingredient" src="assets/images/pistachio-ingredients.png" alt="" width="90" height="90" loading="lazy">
+              <img class="flavor-scene__ingredient" src="assets/images/pistachio-ingredients.png" alt="" width="70" height="70" loading="lazy" style="filter: hue-rotate(10deg) brightness(1.15);">
+              <img class="flavor-scene__ingredient" src="assets/images/pistachio-ingredients.png" alt="" width="60" height="60" loading="lazy" style="filter: saturate(1.3);">
+              <img class="flavor-scene__ingredient" src="assets/images/pistachio-ingredients.png" alt="" width="50" height="50" loading="lazy" style="filter: brightness(1.2) hue-rotate(-8deg);">
+            </div>
+          </div>
+          <span class="flavor-scene__number" aria-hidden="true">03</span>
+        </div>
+
+        <div class="flavor-scene__info">
+          <span class="flavor-scene__label caption-text">Royale Series</span>
+          <h3 class="flavor-scene__name heading-1">Pistachio<br>Royale</h3>
+          <div class="section-divider"></div>
+          <p class="flavor-scene__description body-text">
+            Sicilian Bronte pistachios, slow-roasted and blended into a velvety base with saffron threads and golden honeycomb fragments. Crowned with a dusting of 24-karat gold. Dessert fit for royalty.
+          </p>
+          <div class="flavor-scene__price-card glass-card glass-card--sm">
+            <div class="flavor-scene__price-row">
+              <span class="flavor-scene__price"><span class="price__currency">$</span>22</span>
+              <span class="flavor-scene__price-unit">per scoop</span>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+          <div class="flavor-scene__cta">
+            <a href="#" class="pill-btn pill-btn--light magnetic">
+              Order Now
+              <span class="pill-btn__arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="flavor-divider"></div>
+
+    <!-- ==================== FLAVOR 4: VANILLA ==================== -->
+    <section class="flavor-scene flavor-scene--vanilla" aria-label="Tahitian Vanilla">
+      <div class="flavor-scene__inner">
+        <div class="flavor-scene__product">
+          <div class="flavor-scene__scoop-wrapper">
+            <div class="flavor-scene__scoop-glow" aria-hidden="true"></div>
+            <img
+              class="flavor-scene__scoop"
+              src="assets/images/vanilla-scoop.png"
+              alt="Tahitian Vanilla — ultra-realistic vanilla ice cream scoop with vanilla pods"
+              width="420"
+              height="420"
+              loading="lazy"
+            >
+            <div class="flavor-scene__ingredients" aria-hidden="true">
+              <img class="flavor-scene__ingredient" src="assets/images/vanilla-ingredients.png" alt="" width="90" height="90" loading="lazy">
+              <img class="flavor-scene__ingredient" src="assets/images/vanilla-ingredients.png" alt="" width="70" height="70" loading="lazy" style="filter: brightness(1.1) sepia(0.1);">
+              <img class="flavor-scene__ingredient" src="assets/images/vanilla-ingredients.png" alt="" width="60" height="60" loading="lazy" style="filter: brightness(0.9) contrast(1.1);">
+              <img class="flavor-scene__ingredient" src="assets/images/vanilla-ingredients.png" alt="" width="50" height="50" loading="lazy" style="filter: brightness(1.15);">
+            </div>
+          </div>
+          <span class="flavor-scene__number" aria-hidden="true">04</span>
+        </div>
+
+        <div class="flavor-scene__info">
+          <span class="flavor-scene__label caption-text">Timeless Classic</span>
+          <h3 class="flavor-scene__name heading-1">Tahitian<br>Vanilla</h3>
+          <div class="section-divider"></div>
+          <p class="flavor-scene__description body-text">
+            Hand-scraped Tahitian vanilla beans infused into Madagascar cream, layered with caramelized white chocolate and a breath of orchid essence. The world's finest expression of simplicity.
+          </p>
+          <div class="flavor-scene__price-card glass-card glass-card--sm">
+            <div class="flavor-scene__price-row">
+              <span class="flavor-scene__price"><span class="price__currency">$</span>19</span>
+              <span class="flavor-scene__price-unit">per scoop</span>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+          <div class="flavor-scene__cta">
+            <a href="#" class="pill-btn pill-btn--light magnetic">
+              Order Now
+              <span class="pill-btn__arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STORY SECTION ==================== -->
+    <section class="story section-full" id="story" aria-label="Our Story">
+      <div class="story__inner">
+        <span class="story__label caption-text">Our Story</span>
+        <h2 class="story__title heading-1">Where Art<br>Meets Flavor</h2>
+        <div class="section-divider" style="margin: 0 auto;"></div>
+        <p class="story__text">
+          Born in a Parisian atelier and perfected across three continents, LUXE Creamery represents the pinnacle of frozen artistry. Every scoop is hand-crafted by our master gelato artisans using only the rarest, most exceptional ingredients sourced directly from their origins. We don't make ice cream — we create edible masterpieces.
+        </p>
+
+        <div class="story__stats">
+          <div class="story__stat">
+            <div class="story__stat-number" data-value="47" data-suffix="+">0</div>
+            <div class="story__stat-label">Artisan Flavors</div>
+          </div>
+          <div class="story__stat">
+            <div class="story__stat-number" data-value="12" data-suffix="">0</div>
+            <div class="story__stat-label">Countries Sourced</div>
+          </div>
+          <div class="story__stat">
+            <div class="story__stat-number" data-value="100" data-suffix="%">0</div>
+            <div class="story__stat-label">Natural Ingredients</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE CTA ==================== -->
+    <section class="experience-cta section-full" id="experience" aria-label="Book Experience">
+      <div class="experience-cta__card glass-card">
+        <span class="experience-cta__label caption-text">Exclusive</span>
+        <h2 class="experience-cta__title heading-2">The LUXE Experience</h2>
+        <div class="section-divider" style="margin: 0 auto;"></div>
+        <p class="experience-cta__text body-text">
+          Step into our immersive tasting room. A private, multi-sensory journey through our rarest creations — paired with fine wines, curated music, and architectural dessert presentations.
+        </p>
+        <div class="experience-cta__buttons">
+          <a href="#" class="pill-btn pill-btn--primary magnetic">
+            Book Private Experience
+            <span class="pill-btn__arrow">→</span>
+          </a>
+          <a href="#" class="pill-btn magnetic">
+            Learn More
+            <span class="pill-btn__arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="contact" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__brand-name">LUXE Creamery</div>
+        <p class="footer__brand-desc">
+          Luxury handcrafted ice cream experiences. Every scoop, a masterpiece.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__col-title">Collection</div>
+        <a href="#" class="footer__link">Strawberry Elysium</a>
+        <a href="#" class="footer__link">Dark Obsidian</a>
+        <a href="#" class="footer__link">Pistachio Royale</a>
+        <a href="#" class="footer__link">Tahitian Vanilla</a>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__col-title">Company</div>
+        <a href="#" class="footer__link">Our Story</a>
+        <a href="#" class="footer__link">Artisans</a>
+        <a href="#" class="footer__link">Sustainability</a>
+        <a href="#" class="footer__link">Careers</a>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__col-title">Connect</div>
+        <a href="#" class="footer__link">Instagram</a>
+        <a href="#" class="footer__link">Twitter / X</a>
+        <a href="#" class="footer__link">Press</a>
+        <a href="#" class="footer__link">Contact</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span class="footer__copyright">© 2026 LUXE Creamery. All rights reserved.</span>
+      <div class="footer__socials">
+        <a href="#" class="footer__social-link magnetic" aria-label="Instagram">✦</a>
+        <a href="#" class="footer__social-link magnetic" aria-label="Twitter">✦</a>
+        <a href="#" class="footer__social-link magnetic" aria-label="Facebook">✦</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- App Scripts -->
+  <script src="js/particles.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Hero Headline Split Text -->
+  <script>
+    // Split "Crafted Beyond Imagination." into individual characters for animation
+    (function() {
+      const headline = document.getElementById('hero-headline');
+      if (!headline) return;
+      const text = 'Crafted Beyond Imagination.';
+      headline.innerHTML = '';
+
+      // Split into words, then chars
+      text.split(' ').forEach((word, wi) => {
+        const wordSpan = document.createElement('span');
+        wordSpan.style.display = 'inline-block';
+        wordSpan.style.whiteSpace = 'nowrap';
+
+        word.split('').forEach((char) => {
+          const charSpan = document.createElement('span');
+          charSpan.className = 'char';
+          charSpan.textContent = char;
+          wordSpan.appendChild(charSpan);
+        });
+
+        headline.appendChild(wordSpan);
+
+        // Add space between words
+        if (wi < text.split(' ').length - 1) {
+          const space = document.createElement('span');
+          space.innerHTML = '&nbsp;';
+          space.className = 'char';
+          space.style.display = 'inline-block';
+          headline.appendChild(space);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

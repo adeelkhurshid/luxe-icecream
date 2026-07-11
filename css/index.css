@@ -1,0 +1,256 @@
+/* ============================================
+   ICECREAM LUXE — Design System
+   Neo-Glassmorphism 2.0 × Luxury Dark UI
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+
+/* ---------- Color System ---------- */
+:root {
+  /* Primary */
+  --deep-burgundy:    #2A0006;
+  --ruby-red:         #6B0017;
+  --luxury-crimson:   #8F001F;
+  --soft-cream:       #FFF8F1;
+  --pure-white:       #FFFFFF;
+  --dark-chocolate:   #140404;
+
+  /* Accent (used inside products only) */
+  --gold:             #D4A574;
+  --strawberry-pink:  #FF6B8A;
+  --mint-green:       #7ECFB3;
+  --chocolate-brown:  #4A2C2A;
+  --vanilla-cream:    #F5E6C8;
+
+  /* UI */
+  --glass-bg:         rgba(255, 255, 255, 0.04);
+  --glass-border:     rgba(255, 255, 255, 0.08);
+  --glass-shadow:     rgba(0, 0, 0, 0.4);
+  --text-primary:     #FFF8F1;
+  --text-secondary:   rgba(255, 248, 241, 0.6);
+  --text-muted:       rgba(255, 248, 241, 0.35);
+
+  /* Typography Scale */
+  --font-family:      'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  --fs-display:       clamp(3.5rem, 8vw, 9rem);
+  --fs-h1:            clamp(2.5rem, 5vw, 5rem);
+  --fs-h2:            clamp(2rem, 4vw, 3.5rem);
+  --fs-h3:            clamp(1.25rem, 2vw, 1.75rem);
+  --fs-body:          clamp(0.95rem, 1.2vw, 1.125rem);
+  --fs-small:         clamp(0.75rem, 0.9vw, 0.875rem);
+  --fs-caption:       0.75rem;
+
+  /* Spacing */
+  --space-xs:         0.5rem;
+  --space-sm:         1rem;
+  --space-md:         2rem;
+  --space-lg:         4rem;
+  --space-xl:         6rem;
+  --space-2xl:        10rem;
+
+  /* Borders */
+  --radius-sm:        12px;
+  --radius-md:        20px;
+  --radius-lg:        24px;
+  --radius-xl:        32px;
+  --radius-pill:      100px;
+
+  /* Transitions */
+  --ease-out-expo:    cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart:   cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out:      cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast:    0.3s;
+  --duration-normal:  0.6s;
+  --duration-slow:    1s;
+
+  /* Z-index layers */
+  --z-cursor:         9999;
+  --z-preloader:      9000;
+  --z-nav:            1000;
+  --z-glass-card:     100;
+  --z-particles:      50;
+  --z-content:        10;
+  --z-bg:             1;
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: initial; /* Lenis handles smooth scroll */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--fs-body);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--dark-chocolate);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: none;
+}
+
+button {
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* ---------- Selection ---------- */
+::selection {
+  background: var(--luxury-crimson);
+  color: var(--pure-white);
+}
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--dark-chocolate);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ruby-red);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--luxury-crimson);
+}
+
+/* ---------- Typography Utility ---------- */
+.display-text {
+  font-size: var(--fs-display);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  color: var(--soft-cream);
+}
+
+.heading-1 {
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.heading-2 {
+  font-size: var(--fs-h2);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.heading-3 {
+  font-size: var(--fs-h3);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.body-text {
+  font-size: var(--fs-body);
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.caption-text {
+  font-size: var(--fs-caption);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--text-muted);
+}
+
+/* ---------- Layout Utility ---------- */
+.section-full {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+/* ---------- Visibility ---------- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  :root {
+    --fs-display: clamp(2.5rem, 7vw, 5rem);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --fs-display: clamp(2rem, 10vw, 3.5rem);
+    --space-lg: 3rem;
+    --space-xl: 4rem;
+    --space-2xl: 6rem;
+  }
+
+  body {
+    cursor: auto;
+  }
+
+  a, button {
+    cursor: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --fs-display: clamp(1.75rem, 12vw, 2.5rem);
+    --space-md: 1.25rem;
+  }
+}
